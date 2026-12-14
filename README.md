@@ -15,5 +15,6 @@ Run every script from this folder, for example `python day-01/...`.
 - `data/sales_raw.csv`
 - `data/placements_raw.csv`
 - `data/orders_api.json`
+- `make_my_data.py`
 
 CareerByteCode Team
